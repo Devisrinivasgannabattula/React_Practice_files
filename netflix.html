@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix</title>
+</head>
+<style>
+    body{
+        background-image: url(../src/assets/images/Netflixbg.jpg);
+        background-size:cover;
+    }
+    .bg-shade{
+        background-color:rgba(0,0,0,0.7);
+        height: 100vh;
+    }
+    .brand-title {
+
+            font-size: 50px;
+
+            font-weight: bold;
+
+            color:red;
+
+            text-shadow: 1px 1px 1px white;
+
+        }
+     .section-title {
+
+            font-size: 50px;
+
+            font-family: Arial;
+
+            font-weight: bold;
+
+        }
+
+        .section-subtitle {
+
+            font-size: 22px;
+
+            font-family: Arial;
+
+        }
+</style>
+
+<!-- Bootstrap library-->
+<link rel="stylesheet" href="../node_modules/bootstrap-icons/font/bootstrap-icons.css">
+<link rel="stylesheet" href="../node_modules/bootstrap/dist/css/bootstrap.min.css">
+<script src="../node_modules/bootstrap/dist/js/bootstrap.bundle.js"></script>
+
+<!-- React library-->
+<script src="../node_modules/react/umd/react.development.js"></script>
+<script src="../node_modules/react-dom/umd/react-dom.development.js"></script>
+<script src="../node_modules/@babel/standalone/babel.js"></script>
+
+<!--React Virtual DOM-->
+<script type="text/babel">
+
+    function NetflixIndex(){
+
+        return(
+            <div className="bg-shade">
+                <NetflixHeader/> 
+                <NetflixSection/>
+           </div>
+        );
+
+    }
+        function NetflixSection(){
+        
+        return(
+            <section className="text-white text-center mt-5" >
+
+                <div className="section-title">Unlimited movies, shows,<br/> and more </div>
+
+                   <div className="section-subtitle">Starts at ₹149. Cancel at any time.</div>
+
+                   <NetflixMain />
+                   
+            </section>
+        );
+    }
+    
+    function NetflixHeader(){
+        
+        return(
+            <header className="d-flex justify-content-between align-items-center p-4">
+                
+            <div>
+                <span className="fs-1 text-danger"> NETFLIX </span>
+            </div>
+            
+            <div className="d-flex">
+
+                        <div className="input-group">
+
+                            <span className="input-group-text bi bi-translate"></span>
+
+                            <select className="form-select">
+
+                                <option>Language</option>
+
+                                <option>English</option>
+
+                            </select>
+
+                        </div>
+
+                        <button className="btn btn-danger ms-2">Signin</button>
+
+                    </div>
+
+                </header>
+
+            );
+
+        }
+
+    function NetflixMain(){
+
+            return(
+
+                <main className="mt-4">
+
+                   <p>Ready to watch? Enter your email to create or restart your membership.</p>    
+
+                   <div className="d-flex justify-content-center">
+
+                      <div>
+
+                        <div className="input-group input-group-lg">
+
+                         <input type="email" placeholder="Your email address" className="form-control" />
+
+                         <button className="btn btn-danger">Get Started <span className="bi bi-chevron-right"></span> </button>
+
+                      </div>
+
+                      </div>
+
+                   </div>
+
+                </main>
+
+            )
+
+        }
+
+
+
+    const root=ReactDOM.createRoot(document.getElementById('root'));
+    root.render(<NetflixIndex/>);
+</script> 
+<body>
+    <noscript> Please enable JavaScript to view this website.</noscript>
+    <div id="root"></div>
+</body>
+</html>

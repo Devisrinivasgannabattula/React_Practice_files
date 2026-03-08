@@ -1,0 +1,131 @@
+                                <!--Making react components-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <style>
+        .form{
+
+            border:2px solid gray;
+
+            box-shadow: 4px 2px 2px black;
+
+            padding: 20px;
+
+            width: 250px;
+
+        }
+        .login2{
+
+            display: flex;
+            justify-content: center;
+
+        }
+
+        h1{
+            text-align: center;
+            color:rgb(14, 44, 9);
+            font-family: 'Times New Roman', Times, serif;
+            background-color: rgb(28, 247, 236);
+            padding: 10px;
+        }
+        body{
+            background-color: rgb(64, 251, 27);
+        }
+    </style>
+    <script src="../node_modules/react/umd/react.development.js"></script>
+    <script src="../node_modules/react-dom/umd/react-dom.development.js"></script>
+    <script src="../node_modules/@babel/standalone/babel.js"></script>
+    <script type="text/babel">
+
+        function ForgetAccount(){
+
+            return(
+
+                <div>
+
+                     <details>
+
+                         <summary> Forgot Password </summary>
+
+                         <ul>
+
+                             <li> Recover Id </li>
+
+                             <li> Reset Password </li>
+
+                         </ul>
+
+                     </details>
+
+                </div>
+
+            )
+
+        }
+
+        function Login(){
+
+            return (
+
+               <form className="form">
+
+                  <h3>User login </h3>
+
+                  <dl>
+
+                    <dt>User Name</dt> 
+
+                    <dd><input type="text" /> </dd>
+
+                    <dt>Password</dt> 
+
+                    <dd><input type="password" /> </dd>
+
+                  </dl>
+
+                  <button>Login</button>
+
+                  <ForgetAccount />
+
+               </form>
+
+            )
+
+        }
+
+
+
+        const root = ReactDOM.createRoot(document.getElementById("root"));
+
+        root.render(
+
+             <section>
+
+                <h1 className="h1">Building and Reusing components in React19</h1>
+                  <div className="login2"> <Login /> <Login /> <Login /> <Login /> <Login /> <Login /> <br/></div>
+                  <div className="login2"> <Login /> <Login /> <Login /> <Login /> <Login /> <Login /> <br/></div>
+                  <h1 className="h2"><li>We can use the same component multiple times in our application.</li><li> It helps us to avoid code duplication and makes our code more maintainable.</li></h1>
+                  <div className="login2"> <Login /> <Login /> <Login /> <Login /> <Login /> <Login /> <br/></div>
+                  <div className="login2"> <Login /> <Login /> <Login /> <Login /> <Login /> <Login /> <br/></div>
+                  
+                    
+
+            </section>);
+
+    </script>
+
+</head>
+
+<body>
+
+    <noscript>Please enable Javascript on your browser.</noscript>
+
+    <div id="root"></div>
+
+</body>
+
+</html>
